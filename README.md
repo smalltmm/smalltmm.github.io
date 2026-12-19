@@ -2,7 +2,7 @@
 
 [Academic homepage](https://smalltmm.github.io/) · [中文主页](https://smalltmm.github.io/?lang=zh)
 
-Research on robot learning, language-guided grasping and bimanual manipulation at Southeast University.
+Research on vision-language-action (VLA) models, AI agents, and world action models (WAMs) at Southeast University.
 
 ## Editing
 
@@ -16,4 +16,4 @@ For local preview, run `python -m http.server 8000` in the repository root and v
 
 ## Credits
 
-The paper figures are credited in the research summaries. The evaluation hardware photograph comes from Fig. 4 of the [RoboSynChallenge report](https://robosyn-bench.net/). The campus watercolor is an illustration inspired by Southeast University’s Great Auditorium. DM Sans and Lora are included with their SIL Open Font Licenses in `assets/`.
+The RoboSyn image is a still from a bell-ringing trial on our lab’s dual-arm Piper setup. The campus watercolor is an illustration inspired by Southeast University’s Great Auditorium. DM Sans and Lora are included with their SIL Open Font Licenses in `assets/`.

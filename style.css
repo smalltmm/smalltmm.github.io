@@ -71,6 +71,7 @@ h1,h2{color:var(--ink);font-family:var(--serif);font-weight:400;line-height:1.2}
 h1{display:flex;align-items:baseline;gap:clamp(.8rem,1.32vw,1.24rem);font-size:clamp(2.6rem,3.95vw,3.6rem);letter-spacing:-.055em;font-weight:400;white-space:nowrap;margin-bottom:1.05rem;margin-left:-.043em}
 h1 [lang="zh-CN"]{font-size:.46em;letter-spacing:.075em;font-weight:400;color:#3c5766}
 .intro p{text-wrap:pretty}
+.intro .bio{text-wrap:balance}
 .intro p+p{margin-top:.68rem}
 .intro p a{font-weight:700}
 .affiliation a:last-child,.timeline strong{white-space:nowrap}
@@ -107,6 +108,7 @@ html[lang=zh-CN] .section-title h2{letter-spacing:.045em;font-size:1.8rem}
 .thumbnail img{width:100%;height:100%;object-fit:cover;transition:transform 450ms ease}
 .thumbnail:hover img,.thumbnail:focus-visible img{transform:scale(1.03)}
 #uagrasp img{object-position:center 55%}
+#robosyn .thumbnail img{object-position:center 78%}
 .zoom{display:grid;place-items:center;position:absolute;right:12px;bottom:12px;width:30px;height:30px;background:#fffffff2;color:var(--ink);border-radius:50%;opacity:0;transition:opacity .25s ease}
 .thumbnail:hover .zoom,.thumbnail:focus-visible .zoom{opacity:1}
 h3{font-size:clamp(1.23rem,1.56vw,1.415rem);font-weight:700;color:var(--ink);line-height:1.36;letter-spacing:-.025em;text-wrap:pretty}
@@ -156,7 +158,9 @@ dialog p{font-size:1.03rem;line-height:1.7}
 dialog p+p,dialog figure.bench{margin-top:1rem}
 .experiment{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin:1.3rem 0}
 .experiment img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:5px}
-.bench img{max-height:33vh;object-fit:cover;width:100%;border-radius:9px}
+.bench{width:min(100%,23rem);margin-inline:auto;text-align:center}
+.bench img{width:100%;height:auto;border-radius:9px}
+.bench figcaption{text-wrap:balance}
 dialog .actions{margin-top:1.13rem}
 .contact-box{width:min(26rem,calc(100% - 32px))}
 #address{font-size:1.12rem}
@@ -262,6 +266,7 @@ pre{white-space:pre-wrap;word-break:break-word;padding:1.1rem;font-size:.925rem;
   .content section+section{margin-top:2.5rem}
   .paper{display:block}
   .thumbnail{width:100%;aspect-ratio:1.92;display:block;margin-bottom:.95rem}
+  #robosyn .thumbnail img{object-position:center 85%}
   .zoom{opacity:.95}
   h3{font-size:1.19rem}
   .venue,.authors{font-size:.97rem}

@@ -5,9 +5,9 @@
  <meta name="viewport" content="width=device-width,initial-scale=1">
  <meta name="color-scheme" content="light">
  <meta name="theme-color" content="#ffffff">
- <meta name="description" content="Xiuwei Zhang (张修伟), MIS Lab, Southeast University. Research on robot learning, language-guided grasping and bimanual manipulation.">
+ <meta name="description" content="Xiuwei Zhang (张修伟), MIS Lab, Southeast University. Research on vision-language-action (VLA) models, AI agents, and world action models (WAMs).">
  <meta property="og:title" content="Xiuwei Zhang | 张修伟">
- <meta property="og:description" content="Robot learning and manipulation at Southeast University. Publications, projects and academic background.">
+ <meta property="og:description" content="Vision-language-action models, AI agents, and world action models at Southeast University. Publications and projects.">
  <meta property="og:type" content="profile">
  <link rel="canonical" href="https://smalltmm.github.io/">
  <link rel="alternate" hreflang="en" href="https://smalltmm.github.io/?lang=en">
@@ -37,9 +37,9 @@
     "https://github.com/smalltmm"
   ],
   "knowsAbout": [
-    "Robot learning",
-    "Language-guided grasping",
-    "Bimanual manipulation"
+    "Vision-language-action models",
+    "AI agents",
+    "World action models"
   ]
 }
  </script>
@@ -48,7 +48,7 @@
  <link rel="preload" href="assets/dm-sans.woff" as="font" type="font/woff" crossorigin>
  <link rel="preload" href="assets/lora.woff" as="font" type="font/woff" crossorigin>
  <link rel="preload" href="assets/sipailou.webp" as="image">
- <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="style.css?v=piper-bell">
  <script>
   try {
     const p = new URLSearchParams(location.search).get('lang');
@@ -83,7 +83,7 @@
     <div class="intro">
      <h1 id="my-name"><span lang="en">Xiuwei Zhang</span> <span lang="zh-CN">张修伟</span></h1>
      <p class="affiliation"><span class="en" lang="en">I’m a member of the <strong>MIS Lab</strong> at <a href="https://www.seu.edu.cn/english/" target="_blank" rel="noopener noreferrer">Southeast University</a>, advised by <a href="https://hucaofighting.github.io/" target="_blank" rel="noopener noreferrer">Prof. Hu Cao</a>.</span><span class="zh" lang="zh-CN">我在<a href="https://www.seu.edu.cn/" target="_blank" rel="noopener noreferrer">东南大学</a> <strong>MIS Lab</strong> 开展研究，导师是<a href="https://hucaofighting.github.io/" target="_blank" rel="noopener noreferrer">曹虎教授</a>。</span></p>
-     <p class="bio"><span class="en" lang="en">I study how robots use vision and language to pick objects out of clutter and coordinate both arms.</span><span class="zh" lang="zh-CN">我的研究方向是机器人学习，主要关注语言引导的物体抓取与双臂协作操作。</span></p>
+     <p class="bio"><span class="en" lang="en">My research focuses on vision-language-action (VLA) models, AI agents, and world action models (WAMs).</span><span class="zh" lang="zh-CN">我的研究方向包括视觉语言动作模型（VLA）、智能体（Agent）和世界动作模型（WAM）。</span></p>
      <div class="contacts">
       <a href="mailto:xiuwei.zhang@seu.edu.cn" title="xiuwei.zhang@seu.edu.cn" class="contact" id="email-link" data-open="contact" aria-haspopup="dialog"><svg aria-hidden="true" class="icon mail"><use href="assets/icons.svg#mail"></use></svg><span class="en" lang="en">Email</span><span class="zh" lang="zh-CN">邮箱</span></a>
       <a href="https://github.com/smalltmm" class="contact" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon github"><use href="assets/icons.svg#github"></use></svg>GitHub</a>
@@ -117,7 +117,7 @@
      </div>
     </article>
     <article class="paper" id="robosyn">
-     <button type="button" class="thumbnail" aria-haspopup="dialog" data-open="rs-details" aria-controls="rs-details"><img src="assets/dual-arm.jpg" width="1702" height="1276" alt="Piper robot arms on the RoboSynChallenge evaluation platform" data-zh-alt="RoboSynChallenge 的 Piper 双臂评测平台" loading="lazy"><span class="zoom"><svg aria-hidden="true" class="icon plus"><use href="assets/icons.svg#plus"></use></svg></span></button>
+     <button type="button" class="thumbnail" aria-haspopup="dialog" data-open="rs-details" aria-controls="rs-details"><img src="assets/dual-arm.jpg?v=piper-bell" width="320" height="266" alt="A Piper robot arm pressing a blue desk bell in our lab" data-zh-alt="实验室的 Piper 机械臂正在按蓝色桌铃" loading="lazy"><span class="zoom"><svg aria-hidden="true" class="icon plus"><use href="assets/icons.svg#plus"></use></svg></span></button>
      <div class="paper-copy">
       <h3 lang="en"><button type="button" aria-haspopup="dialog" data-open="rs-details" aria-controls="rs-details">Data Curation and Stage-wise Policies for RoboSynChallenge 2026</button></h3>
       <p class="authors" lang="en">Jiong Liu*, Kaifeng Pei*, <b>Xiuwei Zhang*</b>, Xiaoyu Zhang, Jiawei Jin, Shihua Li, Hu Cao</p>
@@ -208,7 +208,7 @@
    
    <p><span class="en" lang="en">Our team, Hajimi, pooled 29,002 simulated and real demonstrations for ten two-arm tasks. We trained shared policies, then adapted them to individual tasks and to individual stages of pipette manipulation.</span><span class="zh" lang="zh-CN">我们团队整合了 29,002 条仿真与真机示范，覆盖十项双臂任务。我们先训练多任务策略，再针对单个任务和移液器操作的不同阶段进行微调。</span></p>
    <p><span class="en" lang="en">In the public simulator, over 100 trials per task, the policies rang a bell in 91% of trials, operated a mixer in 87% and manipulated a pipette in 75%.</span><span class="zh" lang="zh-CN">在公开仿真环境中，每个任务评测 100 次。按铃、操作混匀器和操作移液器的成功率依次为 91%、87% 和 75%。</span></p>
-   <figure class="bench"><img src="assets/dual-arm.jpg" loading="lazy" alt="Piper platform" data-zh-alt="Piper 双臂实验平台" width="1702" height="1276"><figcaption><span class="en" lang="en">Evaluation hardware. Photo from <a href="https://robosyn-bench.net/" target="_blank" rel="noopener noreferrer">Zhao et al., RoboSynChallenge</a>, Fig. 4.</span><span class="zh" lang="zh-CN">评测硬件。图片来自<a href="https://robosyn-bench.net/" target="_blank" rel="noopener noreferrer"> Zhao 等人的 RoboSynChallenge 赛事报告</a>图 4。</span></figcaption></figure>
+   <figure class="bench"><img src="assets/dual-arm.jpg?v=piper-bell" loading="lazy" alt="One gripper of our dual-arm Piper setup presses a blue bell on the worktable" data-zh-alt="实验室双臂工作台上，Piper 夹爪正按下蓝色桌铃" width="320" height="266"><figcaption><span class="en" lang="en">A bell-ringing trial on our lab’s dual-arm Piper setup.</span><span class="zh" lang="zh-CN">实验室 Piper 双臂平台上的按铃实验。</span></figcaption></figure>
    <div class="actions"><a href="https://arxiv.org/pdf/2612.10786" class="inline-action" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon file"><use href="assets/icons.svg#file"></use></svg><span class="en" lang="en">Read the report</span><span class="zh" lang="zh-CN">阅读技术报告</span></a><a href="https://arxiv.org/abs/2612.10786" class="inline-action" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon link"><use href="assets/icons.svg#link"></use></svg>arXiv</a></div>
   </div>
  </dialog>
