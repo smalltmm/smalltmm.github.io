@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="color-scheme" content="light">
+ <meta name="theme-color" content="#ffffff">
+ <meta name="description" content="Xiuwei Zhang (张修伟), MIS Lab, Southeast University. Research on robot learning, language-guided grasping and bimanual manipulation.">
+ <meta property="og:title" content="Xiuwei Zhang | 张修伟">
+ <meta property="og:description" content="Robot learning and manipulation at Southeast University. Publications, projects and academic background.">
+ <meta property="og:type" content="profile">
+ <link rel="canonical" href="https://smalltmm.github.io/">
+ <link rel="alternate" hreflang="en" href="https://smalltmm.github.io/?lang=en">
+ <link rel="alternate" hreflang="zh-CN" href="https://smalltmm.github.io/?lang=zh">
+ <link rel="alternate" hreflang="x-default" href="https://smalltmm.github.io/">
+ <meta property="og:url" content="https://smalltmm.github.io/">
+ <meta property="og:image" content="https://smalltmm.github.io/assets/sipailou.webp">
+ <meta property="og:image:alt" content="Watercolor of the Southeast University auditorium in Nanjing">
+ <meta name="author" content="Xiuwei Zhang">
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Xiuwei Zhang",
+  "alternateName": "张修伟",
+  "url": "https://smalltmm.github.io/",
+  "image": "https://smalltmm.github.io/assets/xiuwei-zhang.jpg",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Southeast University"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Shanghai University of Engineering Science"
+  },
+  "sameAs": [
+    "https://github.com/smalltmm"
+  ],
+  "knowsAbout": [
+    "Robot learning",
+    "Language-guided grasping",
+    "Bimanual manipulation"
+  ]
+}
+ </script>
+ <title>Xiuwei Zhang | 张修伟 · Southeast University</title>
+ <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+ <link rel="preload" href="assets/dm-sans.woff" as="font" type="font/woff" crossorigin>
+ <link rel="preload" href="assets/lora.woff" as="font" type="font/woff" crossorigin>
+ <link rel="preload" href="assets/sipailou.webp" as="image">
+ <link rel="stylesheet" href="style.css">
+ <script>
+  try {
+    const p = new URLSearchParams(location.search).get('lang');
+    if ((p || localStorage.getItem('xz-language')) === 'zh') document.documentElement.lang = 'zh-CN';
+  } catch {}
+ </script>
+ <script src="site.js" defer></script>
+</head>
+<body>
+ <a class="skip" href="#about"><span class="en" lang="en">Skip to content</span><span class="zh" lang="zh-CN">跳到正文</span></a>
+ <header class="masthead">
+  <div class="shell mast-row">
+   <a href="#about" class="signature" aria-label="Xiuwei Zhang · 张修伟"><img alt="Xiuwei Zhang" src="assets/wordmark.svg" width="159" height="43"></a>
+   <nav id="main-nav" aria-label="Main navigation" data-en-label="Main navigation" data-zh-label="主导航">
+    <a href="#about" aria-current="location"><span class="en" lang="en">About</span><span class="zh" lang="zh-CN">简介</span></a>
+    <a href="#news"><span class="en" lang="en">News</span><span class="zh" lang="zh-CN">动态</span></a>
+    <a href="#publications"><span class="en" lang="en">Publications</span><span class="zh" lang="zh-CN">论文</span></a>
+    <a href="#projects"><span class="en" lang="en">Projects</span><span class="zh" lang="zh-CN">项目</span></a>
+    <a href="#awards"><span class="en" lang="en">Awards</span><span class="zh" lang="zh-CN">荣誉</span></a>
+   </nav>
+   <div class="utilities">
+    <button class="language" type="button" id="language" data-en-label="切换为中文" data-zh-label="Switch to English" aria-label="切换为中文"><svg aria-hidden="true" class="icon globe"><use href="assets/icons.svg#globe"></use></svg><span lang="zh-CN" class="en">中文</span><span lang="en" class="zh">EN</span></button>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu" data-en-label="Menu" data-zh-label="菜单"><svg aria-hidden="true" class="icon menu"><use href="assets/icons.svg#menu"></use></svg><svg aria-hidden="true" class="icon close"><use href="assets/icons.svg#close"></use></svg></button>
+   </div>
+  </div>
+ </header>
+ <main>
+  <section class="hero" id="about" aria-labelledby="my-name">
+   <div class="campus" aria-hidden="true"></div>
+   <div class="shell hero-row">
+    <div class="portrait"><img src="assets/xiuwei-zhang.jpg" alt="Xiuwei Zhang" data-zh-alt="张修伟" width="408" height="559" fetchpriority="high"></div>
+    <div class="intro">
+     <h1 id="my-name"><span lang="en">Xiuwei Zhang</span> <span lang="zh-CN">张修伟</span></h1>
+     <p class="affiliation"><span class="en" lang="en">I’m a member of the <strong>MIS Lab</strong> at <a href="https://www.seu.edu.cn/english/" target="_blank" rel="noopener noreferrer">Southeast University</a>, advised by <a href="https://hucaofighting.github.io/" target="_blank" rel="noopener noreferrer">Prof. Hu Cao</a>.</span><span class="zh" lang="zh-CN">我在<a href="https://www.seu.edu.cn/" target="_blank" rel="noopener noreferrer">东南大学</a> <strong>MIS Lab</strong> 开展研究，导师是<a href="https://hucaofighting.github.io/" target="_blank" rel="noopener noreferrer">曹虎教授</a>。</span></p>
+     <p class="bio"><span class="en" lang="en">I study how robots use vision and language to pick objects out of clutter and coordinate both arms.</span><span class="zh" lang="zh-CN">我的研究方向是机器人学习，主要关注语言引导的物体抓取与双臂协作操作。</span></p>
+     <div class="contacts">
+      <a href="mailto:xiuwei.zhang@seu.edu.cn" title="xiuwei.zhang@seu.edu.cn" class="contact" id="email-link" data-open="contact" aria-haspopup="dialog"><svg aria-hidden="true" class="icon mail"><use href="assets/icons.svg#mail"></use></svg><span class="en" lang="en">Email</span><span class="zh" lang="zh-CN">邮箱</span></a>
+      <a href="https://github.com/smalltmm" class="contact" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon github"><use href="assets/icons.svg#github"></use></svg>GitHub</a>
+      <a href="assets/Xiuwei-Zhang-CV.pdf" class="contact" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon file"><use href="assets/icons.svg#file"></use></svg><span class="en" lang="en">CV</span><span class="zh" lang="zh-CN">英文简历</span></a>
+     </div>
+    </div>
+   </div>
+  </section>
+  <div class="shell content">
+   <section id="news" class="news">
+    <div class="section-title"><h2><span class="en" lang="en">News</span><span class="zh" lang="zh-CN">近期动态</span></h2></div>
+    <ol class="timeline">
+     <li><time datetime="2026-12"><span class="en" lang="en">Dec 2026</span><span class="zh" lang="zh-CN">2026 年 12 月</span></time><div><span class="en" lang="en">Our work on <a href="#uagrasp">language-guided grasping</a> was accepted for an oral presentation at <strong>EHRI 2026</strong>.</span><span class="zh" lang="zh-CN">我们关于<a href="#uagrasp">语言引导抓取</a>的论文获 <strong>EHRI 2026</strong> 录用，入选口头报告。</span></div></li>
+     <li><time datetime="2026-12"><span class="en" lang="en">Dec 2026</span><span class="zh" lang="zh-CN">2026 年 12 月</span></time><div><span class="en" lang="en">Our team, Hajimi, won <strong>third prize</strong> in the <a href="#robosyn">NeurIPS 2026 RoboSynChallenge</a>.</span><span class="zh" lang="zh-CN">我所在的 Hajimi 团队获得 <a href="#robosyn">NeurIPS 2026 RoboSynChallenge</a> <strong>三等奖</strong>。</span></div></li>
+     <li><time datetime="2026-06"><span class="en" lang="en">Jun 2026</span><span class="zh" lang="zh-CN">2026 年 6 月</span></time><div><span class="en" lang="en">I graduated from Shanghai University of Engineering Science with a degree in Robotics Engineering.</span><span class="zh" lang="zh-CN">我从上海工程技术大学机器人工程专业本科毕业，毕业设计研究<a href="#duck">双足机器人运动控制</a>。</span></div></li>
+    </ol>
+   </section>
+   <section id="publications" class="papers">
+    <div class="section-title"><h2><span class="en" lang="en">Selected Publications</span><span class="zh" lang="zh-CN">代表性论文</span></h2></div>
+    <article class="paper" id="uagrasp">
+     <button type="button" class="thumbnail" aria-haspopup="dialog" data-open="ua-details" aria-controls="ua-details"><img src="assets/robot-grasp.jpg" width="1200" height="900" alt="A robotic gripper picking a glue stick from a cluttered table" data-zh-alt="机械臂从密集堆放的物品中抓取胶棒"><span class="zoom"><svg aria-hidden="true" class="icon plus"><use href="assets/icons.svg#plus"></use></svg></span></button>
+     <div class="paper-copy">
+      <h3 lang="en"><button type="button" aria-haspopup="dialog" data-open="ua-details" aria-controls="ua-details">Uncertainty-Aware Vision-Language Models for Target-Oriented Robotic Manipulation</button></h3>
+      <p class="authors" lang="en">Hu Cao, Jiayi Wang, <b>Xiuwei Zhang</b>, Yunpu Ma, Guang Chen, Volker Tresp, Alois Knoll</p>
+      <p class="venue"><strong>EHRI 2026</strong><span class="separator">·</span><span class="en" lang="en">Oral presentation</span><span class="zh" lang="zh-CN">口头报告</span></p>
+      <div class="actions">
+       <button type="button" class="inline-action" aria-haspopup="dialog" data-open="ua-details" aria-controls="ua-details"><svg aria-hidden="true" class="icon info"><use href="assets/icons.svg#info"></use></svg><span class="en" lang="en">Overview</span><span class="zh" lang="zh-CN">研究简介</span></button>
+       <a href="https://smalltmm.github.io/UAGrasp/" class="inline-action" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon link"><use href="assets/icons.svg#link"></use></svg><span class="en" lang="en">Project</span><span class="zh" lang="zh-CN">项目主页</span></a>
+       <button type="button" class="inline-action" aria-haspopup="dialog" data-open="ua-cite" aria-controls="ua-cite"><svg aria-hidden="true" class="icon cite"><use href="assets/icons.svg#cite"></use></svg>BibTeX</button>
+      </div>
+     </div>
+    </article>
+    <article class="paper" id="robosyn">
+     <button type="button" class="thumbnail" aria-haspopup="dialog" data-open="rs-details" aria-controls="rs-details"><img src="assets/dual-arm.jpg" width="1702" height="1276" alt="Piper robot arms on the RoboSynChallenge evaluation platform" data-zh-alt="RoboSynChallenge 的 Piper 双臂评测平台" loading="lazy"><span class="zoom"><svg aria-hidden="true" class="icon plus"><use href="assets/icons.svg#plus"></use></svg></span></button>
+     <div class="paper-copy">
+      <h3 lang="en"><button type="button" aria-haspopup="dialog" data-open="rs-details" aria-controls="rs-details">Data Curation and Stage-wise Policies for RoboSynChallenge 2026</button></h3>
+      <p class="authors" lang="en">Jiong Liu*, Kaifeng Pei*, <b>Xiuwei Zhang*</b>, Xiaoyu Zhang, Jiawei Jin, Shihua Li, Hu Cao</p>
+      <p class="venue"><strong>arXiv 2026</strong><span class="separator">·</span><span class="en" lang="en">Technical report</span><span class="zh" lang="zh-CN">技术报告</span><span class="separator">·</span><span class="equal"><span class="en" lang="en">* Equal contribution</span><span class="zh" lang="zh-CN">* 同等贡献</span></span></p>
+      <div class="actions">
+       <button type="button" class="inline-action" aria-haspopup="dialog" data-open="rs-details" aria-controls="rs-details"><svg aria-hidden="true" class="icon info"><use href="assets/icons.svg#info"></use></svg><span class="en" lang="en">Overview</span><span class="zh" lang="zh-CN">研究简介</span></button>
+       <a href="https://arxiv.org/pdf/2612.10786" class="inline-action" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon file"><use href="assets/icons.svg#file"></use></svg><span class="en" lang="en">Paper</span><span class="zh" lang="zh-CN">论文</span></a>
+       <a href="https://arxiv.org/abs/2612.10786" class="inline-action" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon link"><use href="assets/icons.svg#link"></use></svg>arXiv</a>
+       <button type="button" class="inline-action" aria-haspopup="dialog" data-open="rs-cite" aria-controls="rs-cite"><svg aria-hidden="true" class="icon cite"><use href="assets/icons.svg#cite"></use></svg>BibTeX</button>
+      </div>
+     </div>
+    </article>
+   </section>
+
+   <section id="projects">
+    <div class="section-title"><h2><span class="en" lang="en">Projects</span><span class="zh" lang="zh-CN">项目经历</span></h2></div>
+    <div class="project-list">
+     
+    <details class="project" id="teleop">
+     <summary>
+      <span class="project-date">2026</span>
+      <span class="project-label"><strong><span class="en" lang="en">Bimanual teleoperation for box packing</span><span class="zh" lang="zh-CN">基于 VR 遥操作的双臂纸箱打包</span></strong><span class="subtitle"><span class="en" lang="en">Piper · Meta Quest 3S · ROS 2</span><span class="zh" lang="zh-CN">Piper · Meta Quest 3S · ROS 2</span></span></span>
+      <span class="indicator"><svg aria-hidden="true" class="icon plus"><use href="assets/icons.svg#plus"></use></svg><svg aria-hidden="true" class="icon minus"><use href="assets/icons.svg#minus"></use></svg></span>
+     </summary>
+     <div class="project-body"><p><span class="en" lang="en">I use a pair of VR controllers to collect demonstrations for sealing a cardboard box. One arm holds a flap in place while the other folds the box or applies tape. I’m studying how to make those two motions easier to coordinate and learn from demonstrations.</span><span class="zh" lang="zh-CN">我用左右两个 VR 手柄分别控制 Piper 双臂，采集纸箱封装示范。一只机械臂需要持续压住箱盖，另一只则要折叠纸板或贴合胶带。我正在研究如何提高双臂配合的稳定性，并用这类示范训练操作策略。</span></p></div>
+    </details>
+     
+    <details class="project" id="duck">
+     <summary>
+      <span class="project-date">2026</span>
+      <span class="project-label"><strong><span class="en" lang="en">Learning to walk with Open Duck Mini</span><span class="zh" lang="zh-CN">基于强化学习的双足机器人运动控制</span></strong><span class="subtitle"><span class="en" lang="en">Undergraduate thesis · PPO · Isaac Gym · MuJoCo</span><span class="zh" lang="zh-CN">本科毕业设计 · PPO · Isaac Gym · MuJoCo</span></span></span>
+      <span class="indicator"><svg aria-hidden="true" class="icon plus"><use href="assets/icons.svg#plus"></use></svg><svg aria-hidden="true" class="icon minus"><use href="assets/icons.svg#minus"></use></svg></span>
+     </summary>
+     <div class="project-body"><p><span class="en" lang="en">I trained a walking policy in 2,048 parallel Isaac Gym environments and evaluated it in MuJoCo. I varied the terrain and applied external pushes to test whether the robot could maintain its balance and alternate its steps.</span><span class="zh" lang="zh-CN">我在 Isaac Gym 的 2,048 个并行环境中训练 PPO 行走策略，再迁移到 MuJoCo 进行验证。通过改变地面坡度、设置起伏路面和施加外力扰动，我观察机器人能否保持躯干平稳、双脚交替支撑。</span></p><figure class="gait"><img src="assets/gait.jpg" width="1269" height="536" loading="lazy" alt="Open Duck Mini gait sequence" data-zh-alt="Open Duck Mini 行走过程中连续六帧的姿态"><figcaption><span class="en" lang="en">Six frames of a walking sequence in simulation.</span><span class="zh" lang="zh-CN">仿真环境中的六帧连续步态。</span></figcaption></figure></div>
+    </details>
+     
+    <details class="project" id="robomaster">
+     <summary>
+      <span class="project-date">2023–24</span>
+      <span class="project-label"><strong><span class="en" lang="en">Real-time visual tracking for RoboMaster</span><span class="zh" lang="zh-CN">RoboMaster 实时视觉检测与跟踪</span></strong><span class="subtitle"><span class="en" lang="en">MuYuan Robotics · YOLOv8 · OpenVINO · ROS 2</span><span class="zh" lang="zh-CN">木鸢机甲战队 · YOLOv8 · OpenVINO · ROS 2</span></span></span>
+      <span class="indicator"><svg aria-hidden="true" class="icon plus"><use href="assets/icons.svg#plus"></use></svg><svg aria-hidden="true" class="icon minus"><use href="assets/icons.svg#minus"></use></svg></span>
+     </summary>
+     <div class="project-body"><p><span class="en" lang="en">I combined object detection with geometric pose estimation to track rapidly rotating targets. An extended Kalman filter smoothed camera measurements, and OpenVINO accelerated inference on the robot’s Intel NUC.</span><span class="zh" lang="zh-CN">我结合 YOLOv8 目标检测与 PnP 位姿解算，跟踪快速旋转的目标。使用扩展卡尔曼滤波减小视觉测量噪声，并通过 OpenVINO 在机器人搭载的 Intel NUC 上加速推理。</span></p></div>
+    </details>
+    </div>
+   </section>
+   <section id="awards">
+    <div class="section-title"><h2><span class="en" lang="en">Selected Awards</span><span class="zh" lang="zh-CN">主要荣誉</span></h2></div>
+    <ul class="award-list">
+     <li><time>2026</time><span><span class="en" lang="en">NeurIPS RoboSynChallenge · Team Hajimi</span><span class="zh" lang="zh-CN">NeurIPS RoboSynChallenge · Hajimi 团队</span></span><strong><span class="en" lang="en">Third Prize</span><span class="zh" lang="zh-CN">三等奖</span></strong></li>
+     <li><time>2025</time><span><span class="en" lang="en">China Engineering Practice and Innovation Competition</span><span class="zh" lang="zh-CN">中国大学生工程实践与创新能力大赛</span></span><strong><span class="en" lang="en">First Prize, Shanghai</span><span class="zh" lang="zh-CN">上海市一等奖</span></strong></li>
+     <li><time>2024</time><span><span class="en" lang="en">RoboMaster University Championship</span><span class="zh" lang="zh-CN">RoboMaster 机甲大师超级对抗赛全国赛</span></span><strong><span class="en" lang="en">National Second Prize</span><span class="zh" lang="zh-CN">全国二等奖</span></strong></li>
+     <li><time>2024</time><span><span class="en" lang="en">RoboMaster University Championship · Regional Round</span><span class="zh" lang="zh-CN">RoboMaster 机甲大师超级对抗赛区域赛</span></span><strong><span class="en" lang="en">First Prize, Eastern Region</span><span class="zh" lang="zh-CN">东部赛区一等奖</span></strong></li>
+     <li><time>2024</time><span><span class="en" lang="en">Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling</span><span class="zh" lang="zh-CN">美国大学生数学建模竞赛（MCM/ICM）</span></span><strong><span class="en" lang="en">Honorable Mention</span><span class="zh" lang="zh-CN">荣誉奖</span></strong></li>
+    </ul>
+   </section>
+  </div>
+ </main>
+ <footer>
+  <div class="shell foot-row">
+    <span>© 2026 <span class="en" lang="en">Xiuwei Zhang</span><span class="zh" lang="zh-CN">张修伟</span></span>
+    <a href="mailto:xiuwei.zhang@seu.edu.cn">xiuwei.zhang@seu.edu.cn</a>
+    <a href="#about"><span class="en" lang="en">Back to top</span><span class="zh" lang="zh-CN">返回顶部</span></a>
+  </div>
+ </footer>
+ 
+ <dialog id="contact" aria-labelledby="contact-heading" class="contact-box">
+  <div class="modal-body">
+   <div class="modal-head"><h2 id="contact-heading"><span class="en" lang="en">Email</span><span class="zh" lang="zh-CN">电子邮箱</span></h2><button class="dismiss" type="button" data-dismiss aria-label="Close" data-en-label="Close" data-zh-label="关闭"><svg aria-hidden="true" class="icon close"><use href="assets/icons.svg#close"></use></svg></button></div>
+   <p id="address">xiuwei.zhang@seu.edu.cn</p><div class="actions"><a class="inline-action" href="mailto:xiuwei.zhang@seu.edu.cn"><svg aria-hidden="true" class="icon mail"><use href="assets/icons.svg#mail"></use></svg><span class="en" lang="en">Write an email</span><span class="zh" lang="zh-CN">写邮件</span></a><button class="inline-action" type="button" data-copy="address"><svg aria-hidden="true" class="icon copy"><use href="assets/icons.svg#copy"></use></svg><span class="en" lang="en">Copy address</span><span class="zh" lang="zh-CN">复制地址</span></button><span class="feedback" role="status" aria-live="polite"></span></div>
+  </div>
+ </dialog>
+ 
+ <dialog id="ua-details" aria-labelledby="ua-details-heading">
+  <div class="modal-body">
+   <div class="modal-head"><h2 id="ua-details-heading"><span class="en" lang="en">Language-guided grasping</span><span class="zh" lang="zh-CN">语言引导抓取</span></h2><button class="dismiss" type="button" data-dismiss aria-label="Close" data-en-label="Close" data-zh-label="关闭"><svg aria-hidden="true" class="icon close"><use href="assets/icons.svg#close"></use></svg></button></div>
+   
+   <p><span class="en" lang="en">What should a robot do when several objects overlap and only a small part of the requested object is visible? We trained a model to predict both where to grasp and how uncertain each prediction is.</span><span class="zh" lang="zh-CN">当多个物体相互遮挡，只能看到目标的一小部分时，机器人应该从哪里抓？我们让模型同时预测抓取位置和各处预测的不确定性。</span></p>
+   <div class="experiment"><figure><img src="assets/camera.jpg" width="640" height="480" alt="Camera view" data-zh-alt="相机视角" decoding="async"><figcaption><span class="en" lang="en">Camera view</span><span class="zh" lang="zh-CN">相机视角</span></figcaption></figure><figure><img src="assets/grasp-pose.jpg" width="640" height="480" alt="Predicted grasp" data-zh-alt="预测抓取位姿" decoding="async"><figcaption><span class="en" lang="en">Predicted grasp</span><span class="zh" lang="zh-CN">预测抓取位姿</span></figcaption></figure><figure><img src="assets/robot-grasp.jpg" width="640" height="480" alt="Pick" data-zh-alt="抓取" decoding="async"><figcaption><span class="en" lang="en">Pick</span><span class="zh" lang="zh-CN">抓取</span></figcaption></figure><figure><img src="assets/robot-place.jpg" width="640" height="480" alt="Place" data-zh-alt="放置" decoding="async"><figcaption><span class="en" lang="en">Place</span><span class="zh" lang="zh-CN">放置</span></figcaption></figure></div>
+   <p><span class="en" lang="en">In 150 real-robot trials, we executed the grasp with the highest predicted mean quality. Success rates were 94% for isolated objects, 98% for scattered objects and 84% for cluttered scenes.</span><span class="zh" lang="zh-CN">在 150 次真机实验中，我们执行预测质量均值最高的抓取。单物体、分散和密集堆叠场景下的成功率分别为 94%、98% 和 84%。</span></p>
+   <div class="actions"><a href="https://smalltmm.github.io/UAGrasp/" class="inline-action" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon link"><use href="assets/icons.svg#link"></use></svg><span class="en" lang="en">Project page</span><span class="zh" lang="zh-CN">项目主页</span></a></div>
+  </div>
+ </dialog>
+ 
+ <dialog id="rs-details" aria-labelledby="rs-details-heading">
+  <div class="modal-body">
+   <div class="modal-head"><h2 id="rs-details-heading"><span class="en" lang="en">Bimanual manipulation at RoboSyn</span><span class="zh" lang="zh-CN">RoboSyn 双臂操作</span></h2><button class="dismiss" type="button" data-dismiss aria-label="Close" data-en-label="Close" data-zh-label="关闭"><svg aria-hidden="true" class="icon close"><use href="assets/icons.svg#close"></use></svg></button></div>
+   
+   <p><span class="en" lang="en">Our team, Hajimi, pooled 29,002 simulated and real demonstrations for ten two-arm tasks. We trained shared policies, then adapted them to individual tasks and to individual stages of pipette manipulation.</span><span class="zh" lang="zh-CN">我们团队整合了 29,002 条仿真与真机示范，覆盖十项双臂任务。我们先训练多任务策略，再针对单个任务和移液器操作的不同阶段进行微调。</span></p>
+   <p><span class="en" lang="en">In the public simulator, over 100 trials per task, the policies rang a bell in 91% of trials, operated a mixer in 87% and manipulated a pipette in 75%.</span><span class="zh" lang="zh-CN">在公开仿真环境中，每个任务评测 100 次。按铃、操作混匀器和操作移液器的成功率依次为 91%、87% 和 75%。</span></p>
+   <figure class="bench"><img src="assets/dual-arm.jpg" loading="lazy" alt="Piper platform" data-zh-alt="Piper 双臂实验平台" width="1702" height="1276"><figcaption><span class="en" lang="en">Evaluation hardware. Photo from <a href="https://robosyn-bench.net/" target="_blank" rel="noopener noreferrer">Zhao et al., RoboSynChallenge</a>, Fig. 4.</span><span class="zh" lang="zh-CN">评测硬件。图片来自<a href="https://robosyn-bench.net/" target="_blank" rel="noopener noreferrer"> Zhao 等人的 RoboSynChallenge 赛事报告</a>图 4。</span></figcaption></figure>
+   <div class="actions"><a href="https://arxiv.org/pdf/2612.10786" class="inline-action" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon file"><use href="assets/icons.svg#file"></use></svg><span class="en" lang="en">Read the report</span><span class="zh" lang="zh-CN">阅读技术报告</span></a><a href="https://arxiv.org/abs/2612.10786" class="inline-action" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon link"><use href="assets/icons.svg#link"></use></svg>arXiv</a></div>
+  </div>
+ </dialog>
+ 
+ <dialog id="ua-cite" aria-labelledby="ua-cite-heading" class="cite-box">
+  <div class="modal-body">
+   <div class="modal-head"><h2 id="ua-cite-heading">BibTeX</h2><button class="dismiss" type="button" data-dismiss aria-label="Close" data-en-label="Close" data-zh-label="关闭"><svg aria-hidden="true" class="icon close"><use href="assets/icons.svg#close"></use></svg></button></div>
+   <pre id="ua-entry" tabindex="0" lang="en">@inproceedings{cao2026uncertainty,
+  title = {Uncertainty-Aware Vision-Language Models for Target-Oriented Robotic Manipulation},
+  author = {Cao, Hu and Wang, Jiayi and Zhang, Xiuwei and Ma, Yunpu and Chen, Guang and Tresp, Volker and Knoll, Alois},
+  booktitle = {2026 International Conference on Embodied Human-Robot Intelligence (EHRI)},
+  year = {2026},
+  url = {https://smalltmm.github.io/UAGrasp/}
+}</pre><div class="actions"><button class="inline-action" type="button" data-copy="ua-entry"><svg aria-hidden="true" class="icon copy"><use href="assets/icons.svg#copy"></use></svg><span class="en" lang="en">Copy BibTeX</span><span class="zh" lang="zh-CN">复制 BibTeX</span></button><span class="feedback" role="status" aria-live="polite"></span></div>
+  </div>
+ </dialog>
+ <dialog id="rs-cite" aria-labelledby="rs-cite-heading" class="cite-box">
+  <div class="modal-body">
+   <div class="modal-head"><h2 id="rs-cite-heading">BibTeX</h2><button class="dismiss" type="button" data-dismiss aria-label="Close" data-en-label="Close" data-zh-label="关闭"><svg aria-hidden="true" class="icon close"><use href="assets/icons.svg#close"></use></svg></button></div>
+   <pre id="rs-entry" tabindex="0" lang="en">@misc{liu2026robosyn,
+  title = {Data Curation and Stage-wise Policies for {RoboSynChallenge} 2026},
+  author = {Liu, Jiong and Pei, Kaifeng and Zhang, Xiuwei and Zhang, Xiaoyu and Jin, Jiawei and Li, Shihua and Cao, Hu},
+  year = {2026},
+  eprint = {2612.10786},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2612.10786}
+}</pre><div class="actions"><button class="inline-action" type="button" data-copy="rs-entry"><svg aria-hidden="true" class="icon copy"><use href="assets/icons.svg#copy"></use></svg><span class="en" lang="en">Copy BibTeX</span><span class="zh" lang="zh-CN">复制 BibTeX</span></button><span class="feedback" role="status" aria-live="polite"></span></div>
+  </div>
+ </dialog>
+</body>
+</html>
